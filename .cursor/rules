@@ -1,0 +1,67 @@
+---
+description: Databricks AI Dev Kit - Global skills and MCP tools for Databricks development
+---
+
+You have access to the complete Databricks AI Dev Kit with 36 Databricks and MLflow skills.
+
+## Available Skills
+
+Skills are located in `.cursor/skills/` and cover:
+
+### Core Skills (always active)
+- **databricks-config** - Profile authentication setup
+- **databricks-docs** - Documentation reference
+- **databricks-python-sdk** - Databricks Python SDK, Connect, and REST API
+- **databricks-unity-catalog** - Unity Catalog governance
+
+### Data Engineering
+- **databricks-spark-declarative-pipelines** - SDP/LDP/DLT, CDC, SCD Type 2
+- **databricks-spark-structured-streaming** - Real-time streaming patterns
+- **databricks-jobs** - Lakeflow Jobs workflow orchestration
+- **databricks-bundles** - Databricks Asset Bundles deployment
+- **databricks-dbsql** - SQL scripting, materialized views, AI functions
+- **databricks-iceberg** - Apache Iceberg tables, UniForm, IRC
+- **databricks-zerobus-ingest** - gRPC data ingestion into Delta tables
+- **spark-python-data-source** - Custom Spark Python data sources
+- **databricks-metric-views** - Unity Catalog Metric Views
+
+### Analytics & BI
+- **databricks-aibi-dashboards** - AI/BI Dashboards creation and management
+- **databricks-genie** - Genie Spaces for natural language SQL
+- **databricks-metric-views** - Governed business metrics in YAML
+
+### AI/ML Engineering
+- **databricks-agent-bricks** - Knowledge Assistants, Genie Spaces, Supervisor Agents
+- **databricks-ai-functions** - Built-in AI Functions, doc processing, custom RAG
+- **databricks-vector-search** - Vector Search endpoints, indexes, RAG
+- **databricks-model-serving** - Deploy MLflow models and AI agents
+- **databricks-mlflow-evaluation** - MLflow evaluation and trace analysis
+- **databricks-synthetic-data-gen** - Synthetic test data generation
+- **databricks-unstructured-pdf-generation** - Generate synthetic PDFs for RAG
+
+### App Development
+- **databricks-apps-python** - Databricks Apps with AppKit, Dash, Streamlit
+- **databricks-lakebase-autoscale** - Managed PostgreSQL with autoscaling
+- **databricks-lakebase-provisioned** - Lakebase data connections and reverse ETL
+
+### MLflow Skills
+- **agent-evaluation** - End-to-end agent evaluation workflow
+- **analyze-mlflow-chat-session** - Debug multi-turn conversations
+- **analyze-mlflow-trace** - Debug traces, spans, and assessments
+- **instrumenting-with-mlflow-tracing** - Add MLflow tracing to Python/TypeScript
+- **mlflow-onboarding** - MLflow setup guide for new users
+- **querying-mlflow-metrics** - Aggregated metrics and time-series analysis
+- **retrieving-mlflow-traces** - Trace search and filtering
+- **searching-mlflow-docs** - Search MLflow documentation
+
+### Agent Skills
+- **databricks** - CLI auth, Unity Catalog, data exploration
+- **databricks-apps** - AppKit + all frameworks
+- **databricks-lakebase** - Lakebase OLTP patterns
+
+## MCP Server
+
+The Databricks MCP server provides 75+ executable tools. It is configured in `.cursor/mcp.json`.
+The server requires a valid Databricks profile in `~/.databrickscfg`.
+
+To authenticate: `databricks configure --profile DEFAULT`
